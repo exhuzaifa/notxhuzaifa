@@ -51,11 +51,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Techsynx/exhuzaifa"
+    "url": "https://github.com/exhuzaifa/exhuzaifa"
   },
-  "homepage": "https://github.com/Techsynx/exhuzaifa#readme",
+  "homepage": "https://github.com/exhuzaifa/exhuzaifa#readme",
   "bugs": {
-    "url": "https://github.com/Techsynx/exhuzaifa/issues",
+    "url": "https://github.com/exhuzaifa/exhuzaifa/issues",
     "email": "exhuzaifa@gmail.com"
   },
   "funding": [
